@@ -33,7 +33,7 @@ Authors:
  * Mark Porter (porterma _at_ lanl.gov)
  * Qinjun Kang (qkang _at_ lanl.gov)
 
-The software framework of this work was supported by the DR-??, PI Bill Carey ([mailto:bcarey@lanl.gov]).  The physics kernels of this work are based upon implementations by Qinjun Kang and collaborators over the course of various projects at LANL.  Much support was provided by the development team of the pore-scale and hybrid modeling group for carbon sequestration at LANL, including especially 
+The software framework of this work was supported by a LANL LDRD-DR project, PI Bill Carey.  The physics kernels of this work are based upon implementations by Qinjun Kang and collaborators over the course of various projects at LANL.  Much support was provided by the development team of the pore-scale and hybrid modeling group for carbon sequestration at LANL, including especially 
 
  * Peter Lichtner
  * J. David Moulton
