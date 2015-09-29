@@ -42,11 +42,10 @@ The software framework of this work was supported by a LANL LDRD-DR project, PI 
 
 In progress...
 
- * [Docs/RepoAccess Getting the code ]
- * [Docs/Petsc Installing pre-requisite third party libraries]
- * [Docs/Install Installing Taxila LBM]
- * [Docs/Running Running Taxila LBM -- a first example]
- * [Docs/Output Reading output and visualization]
+ * [Installing pre-requisite third party libraries](DocsInstallTPL)
+ * [Installing Taxila LBM](DocsInstallTaxila)
+ * [Running Taxila LBM -- a first example](DocsRunTaxila)
+ * [Reading output and visualization](DocsVis)
 
 For more, see the source code's INSTALL and README files.  A paper with most functionality and theory described is in preparation, and more extensive documentation and Users Manual will be completed as time and money allow...
 
