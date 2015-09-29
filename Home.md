@@ -58,6 +58,6 @@ Taxila LBM is available under the LGPL license.  Please see the source code's CO
 
 If you use this code in your work, please cite... 
 
-**Code design, performance, etc:**  Ethan T Coon, Mark L Porter, Qinjun Kang. _Taxila LBM: a parallel, modular lattice Boltzmann framework for simulating pore-scale flow in porous media._ Computational Geosciences. [http://link.springer.com/article/10.1007%2Fs10596-013-9379-6 DOI 10.1007/s10596-013-9379-6]
+**Code design, performance, etc:**  Ethan T Coon, Mark L Porter, Qinjun Kang. _Taxila LBM: a parallel, modular lattice Boltzmann framework for simulating pore-scale flow in porous media._ Computational Geosciences. [DOI 10.1007/s10596-013-9379-6](http://link.springer.com/article/10.1007%2Fs10596-013-9379-6)
 
-**Theory, models:** Mark L. Porter, E. T. Coon, Q. Kang, J. D. Moulton, and J. W. Carey. _Multicomponent interparticle-potential lattice Boltzmann model for fluids with large viscosity ratios._ Phys Rev E. [http://pre.aps.org/abstract/PRE/v86/i3/e036701 DOI 10.1103/PhysRevE.86.036701]
+**Theory, models:** Mark L. Porter, E. T. Coon, Q. Kang, J. D. Moulton, and J. W. Carey. _Multicomponent interparticle-potential lattice Boltzmann model for fluids with large viscosity ratios._ Phys Rev E. [DOI 10.1103/PhysRevE.86.036701](http://pre.aps.org/abstract/PRE/v86/i3/e036701)
